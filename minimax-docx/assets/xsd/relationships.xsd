@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Minimal schema for OPC relationships namespace attributes (r:id) -->
+<!-- Referenced by wml-subset.xsd so XmlSchemaSet can resolve r:id on .NET 10 -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+           targetNamespace="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+           elementFormDefault="qualified">
+
+  <xs:attribute name="id" type="xs:string"/>
+
+</xs:schema>
